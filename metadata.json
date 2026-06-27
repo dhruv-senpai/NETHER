@@ -1,0 +1,6 @@
+{
+  "name": "NETHER",
+  "description": "Futuristic AI chat assistant with Speech-to-Text, Multimodal camera input, local history, and intelligent image generation limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
